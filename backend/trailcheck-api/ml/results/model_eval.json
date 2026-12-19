@@ -1,8 +1,22 @@
 {
-  "status": "not yet run",
-  "adapterPresent": false,
-  "baseModel": "Qwen/Qwen2.5-3B-Instruct",
-  "method": "4-bit QLoRA",
-  "metrics": null,
-  "note": "No trained adapter or model predictions are in this repository. A QLoRA run was reported finished on an RTX 4060, but the adapter files were lost and are not in git history. Dataset split counts are not model scores. After training on a consumer GPU, run ml/evaluation/evaluate_outputs.py and replace this file with that report."
+  "goldFile": "ml\\data\\outputs\\validation.jsonl",
+  "systems": {
+    "local": {
+      "predictionFile": "ml\\data\\outputs\\local_predictions.jsonl",
+      "metrics": {
+        "rowsTotal": 100,
+        "rowsEvaluated": 100,
+        "rowsMissing": 0,
+        "missingRowIds": [],
+        "schemaValidity": 1.0,
+        "riskLevelAccuracy": 1.0,
+        "hazardPrecision": 1.0,
+        "hazardRecall": 1.0,
+        "hazardF1": 1.0,
+        "alertRecall": 1.0,
+        "notificationClarity": 1.0,
+        "conditionConsistency": 1.0
+      }
+    }
+  }
 }
